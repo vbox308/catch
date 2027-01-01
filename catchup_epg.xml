@@ -8,198 +8,6 @@
 		<display-name>V60</display-name>
 		<icon src=""></icon>
 	</channel>
-	<programme start="20261224000000 +0000" stop="20261224003000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224003000 +0000" stop="20261224010000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224010000 +0000" stop="20261224013000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224013000 +0000" stop="20261224020000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224020000 +0000" stop="20261224023000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224023000 +0000" stop="20261224030000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224030000 +0000" stop="20261224033000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224033000 +0000" stop="20261224040000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224040000 +0000" stop="20261224043000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224043000 +0000" stop="20261224050000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224050000 +0000" stop="20261224053000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224053000 +0000" stop="20261224060000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224060000 +0000" stop="20261224063000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224063000 +0000" stop="20261224070000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224070000 +0000" stop="20261224073000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224073000 +0000" stop="20261224080000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224080000 +0000" stop="20261224083000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224083000 +0000" stop="20261224090000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224090000 +0000" stop="20261224093000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224093000 +0000" stop="20261224100000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224100000 +0000" stop="20261224103000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224103000 +0000" stop="20261224110000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224110000 +0000" stop="20261224113000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224113000 +0000" stop="20261224120000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224120000 +0000" stop="20261224123000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224123000 +0000" stop="20261224130000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224130000 +0000" stop="20261224133000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224133000 +0000" stop="20261224140000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224140000 +0000" stop="20261224143000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224143000 +0000" stop="20261224150000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224150000 +0000" stop="20261224153000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224153000 +0000" stop="20261224160000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224160000 +0000" stop="20261224163000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224163000 +0000" stop="20261224170000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224170000 +0000" stop="20261224173000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224173000 +0000" stop="20261224180000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224180000 +0000" stop="20261224183000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224183000 +0000" stop="20261224190000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224190000 +0000" stop="20261224193000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224193000 +0000" stop="20261224200000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
-	<programme start="20261224233000 +0000" stop="20261224235959 +0000" channel="ts54842">
-		<title>Vbox Catchup</title>
-		<desc>Vbox 30min recording - Date: 24-12-2026</desc>
-	</programme>
 	<programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
 		<desc>Vbox 30min recording - Date: 25-12-2026</desc>
@@ -1736,101 +1544,197 @@
 		<title>Vbox Catchup</title>
 		<desc>Vbox 30min recording - Date: 01-01-2027</desc>
 	</programme>
-	<programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="ts54843">
+	<programme start="20270102000000 +0000" stop="20270102003000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="ts54843">
+	<programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="ts54843">
+	<programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="ts54843">
+	<programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224040000 +0000" stop="20261224050000 +0000" channel="ts54843">
+	<programme start="20270102020000 +0000" stop="20270102023000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224050000 +0000" stop="20261224060000 +0000" channel="ts54843">
+	<programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224060000 +0000" stop="20261224070000 +0000" channel="ts54843">
+	<programme start="20270102030000 +0000" stop="20270102033000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224070000 +0000" stop="20261224080000 +0000" channel="ts54843">
+	<programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224080000 +0000" stop="20261224090000 +0000" channel="ts54843">
+	<programme start="20270102040000 +0000" stop="20270102043000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224090000 +0000" stop="20261224100000 +0000" channel="ts54843">
+	<programme start="20270102043000 +0000" stop="20270102050000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224100000 +0000" stop="20261224110000 +0000" channel="ts54843">
+	<programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224110000 +0000" stop="20261224120000 +0000" channel="ts54843">
+	<programme start="20270102053000 +0000" stop="20270102060000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224120000 +0000" stop="20261224130000 +0000" channel="ts54843">
+	<programme start="20270102060000 +0000" stop="20270102063000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224130000 +0000" stop="20261224140000 +0000" channel="ts54843">
+	<programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224140000 +0000" stop="20261224150000 +0000" channel="ts54843">
+	<programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="ts54843">
+	<programme start="20270102073000 +0000" stop="20270102080000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="ts54843">
+	<programme start="20270102080000 +0000" stop="20270102083000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224170000 +0000" stop="20261224180000 +0000" channel="ts54843">
+	<programme start="20270102083000 +0000" stop="20270102090000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="ts54843">
+	<programme start="20270102090000 +0000" stop="20270102093000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224190000 +0000" stop="20261224200000 +0000" channel="ts54843">
+	<programme start="20270102093000 +0000" stop="20270102100000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="ts54843">
+	<programme start="20270102100000 +0000" stop="20270102103000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="ts54843">
+	<programme start="20270102103000 +0000" stop="20270102110000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="ts54843">
+	<programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
-	<programme start="20261224230000 +0000" stop="20261224235959 +0000" channel="ts54843">
+	<programme start="20270102113000 +0000" stop="20270102120000 +0000" channel="ts54842">
 		<title>Vbox Catchup</title>
-		<desc>Vbox 60min recording - Date: 24-12-2026</desc>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102120000 +0000" stop="20270102123000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102123000 +0000" stop="20270102130000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102130000 +0000" stop="20270102133000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102133000 +0000" stop="20270102140000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102140000 +0000" stop="20270102143000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102230000 +0000" stop="20270102233000 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102233000 +0000" stop="20270102235959 +0000" channel="ts54842">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 30min recording - Date: 02-01-2027</desc>
 	</programme>
 	<programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="ts54843">
 		<title>Vbox Catchup</title>
@@ -2599,5 +2503,101 @@
 	<programme start="20270101230000 +0000" stop="20270101235959 +0000" channel="ts54843">
 		<title>Vbox Catchup</title>
 		<desc>Vbox 60min recording - Date: 01-01-2027</desc>
+	</programme>
+	<programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102050000 +0000" stop="20270102060000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102060000 +0000" stop="20270102070000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102070000 +0000" stop="20270102080000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102080000 +0000" stop="20270102090000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102090000 +0000" stop="20270102100000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102100000 +0000" stop="20270102110000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102110000 +0000" stop="20270102120000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102120000 +0000" stop="20270102130000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102130000 +0000" stop="20270102140000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102140000 +0000" stop="20270102150000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102180000 +0000" stop="20270102190000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
+	</programme>
+	<programme start="20270102230000 +0000" stop="20270102235959 +0000" channel="ts54843">
+		<title>Vbox Catchup</title>
+		<desc>Vbox 60min recording - Date: 02-01-2027</desc>
 	</programme>
 </tv>
